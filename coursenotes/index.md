@@ -79,6 +79,17 @@ description: 整门课程的视频笔记，按讲次整理核心结论、板书�
   </div>
 </a>
 
+<a class="book-card" href="./games102-geometric-modeling/">
+  <h3>GAMES102 几何建模与处理</h3>
+  <div class="book-sub">USTC 2020 · 刘利刚 · 15 P</div>
+  <p>从数据拟合、三次样条、Bezier/B 样条与 NURBS，走到离散微分几何、微分坐标、曲面去噪与剖分、参数化与简化、曲面重建、几何建模、纹理合成与形状分析；中文图文笔记，按知识模块组织，配关键帧与时间戳。</p>
+  <div class="book-tags">
+    <span>14 讲</span>
+    <span>约 22 小时</span>
+    <span>220 张关键帧</span>
+  </div>
+</a>
+
 <a class="book-card" href="./topics/">
   <h3>专题视频笔记</h3>
   <div class="book-sub">单个技术视频的拆解</div>
@@ -92,7 +103,7 @@ description: 整门课程的视频笔记，按讲次整理核心结论、板书�
 
 </div>
 
-全部笔记合计 **87 篇、约 87 小时视频课程、1681 张插图**。其中 CS231A 没有录像，那 14 篇是官方 Course Notes 的逐节全译与课件笔记，不计入视频时长。
+全部笔记合计 **101 篇、约 109 小时视频课程、1901 张插图**。其中 CS231A 没有录像，那 14 篇是官方 Course Notes 的逐节全译与课件笔记，不计入视频时长。
 
 ## 一页笔记长什么样
 

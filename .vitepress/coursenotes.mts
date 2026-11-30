@@ -130,6 +130,27 @@ export const courseNotesSidebar = [
     ],
   },
   {
+    text: "GAMES102 几何建模与处理",
+    collapsed: true,
+    items: [
+      { text: '课程首页', link: '/coursenotes/games102-geometric-modeling/' },
+      { text: "L02 · 数据拟合", link: '/coursenotes/games102-geometric-modeling/l02-data-fitting' },
+      { text: "L03 · 参数曲线拟合", link: '/coursenotes/games102-geometric-modeling/l03-parametric-curve-fitting' },
+      { text: "L04 · 三次样条函数", link: '/coursenotes/games102-geometric-modeling/l04-cubic-splines' },
+      { text: "L05 · Bezier 曲线与 B 样条曲线", link: '/coursenotes/games102-geometric-modeling/l05-bezier-b-spline' },
+      { text: "L06 · NURBS 曲线、细分曲线、隐式曲线与 NURBS 曲面", link: '/coursenotes/games102-geometric-modeling/l06-nurbs-subdivision-implicit' },
+      { text: "L07 · 曲线光顺、离散曲线与三角网格", link: '/coursenotes/games102-geometric-modeling/l07-curve-fairing-meshes' },
+      { text: "L08 · 离散微分几何与 Utopia 框架", link: '/coursenotes/games102-geometric-modeling/l08-discrete-differential-geometry' },
+      { text: "L09 · 微分坐标", link: '/coursenotes/games102-geometric-modeling/l09-laplacian-coordinates' },
+      { text: "L10 · 曲面去噪、采样与剖分", link: '/coursenotes/games102-geometric-modeling/l10-surface-denoising-sampling' },
+      { text: "L11 · 曲面参数化与曲面简化", link: '/coursenotes/games102-geometric-modeling/l11-parameterization-simplification' },
+      { text: "L12 · 几何映射与几何优化", link: '/coursenotes/games102-geometric-modeling/l12-geometric-mapping-optimization' },
+      { text: "L13 · 曲面重建", link: '/coursenotes/games102-geometric-modeling/l13-surface-reconstruction' },
+      { text: "L14 · 几何建模", link: '/coursenotes/games102-geometric-modeling/l14-geometric-modeling' },
+      { text: "L15 · 纹理合成、形状分析与课程结语", link: '/coursenotes/games102-geometric-modeling/l15-texture-synthesis-shape-analysis' },
+    ],
+  },
+  {
     text: "专题视频笔记",
     collapsed: true,
     items: [

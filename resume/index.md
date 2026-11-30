@@ -17,7 +17,7 @@ title: Resume (Chinese)
 
 | | |
 |---|---|
-| **姓名** | Tiber Z |
+| **姓名** | Tiber |
 | **职位** | AI算法工程师 |
 | **研究方向** | 3D计算机视觉、深度学习 |
 | **邮箱** | iplayowdva@outlook.com |

@@ -17,7 +17,7 @@ title: Resume (English)
 
 | | |
 |---|---|
-| **Name** | San Zhang (Example) |
+| **Name** | Tiber |
 | **Title** | AI Algorithm Engineer |
 | **Research Interests** | Computer Vision, Deep Learning |
 | **Email** | your.email@example.com |

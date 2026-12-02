@@ -90,6 +90,17 @@ description: 整门课程的视频笔记，按讲次整理核心结论、板书�
   </div>
 </a>
 
+<a class="book-card" href="./mit-6s183-diffusion-iap-2026/">
+  <h3>MIT 6.S183 扩散模型实践导论</h3>
+  <div class="book-sub">A Practical Introduction to Diffusion Models · IAP 2026</div>
+  <p>一门六讲的扩散模型短课：从 VAE、GAN 的困境讲到「固定去噪映射」为何胜出，再把 DDPM、DDIM、Flow-ODE、反向 SDE 与 Tweedie 公式统一成同一张等价地图，接着讲 Classifier / Classifier-Free Guidance、少步蒸馏与 2D→3D 先验迁移、潜空间图像与机器人策略应用，最后讨论记忆与泛化。</p>
+  <div class="book-tags">
+    <span>6 讲</span>
+    <span>约 5 小时</span>
+    <span>105 张关键帧</span>
+  </div>
+</a>
+
 <a class="book-card" href="./topics/">
   <h3>专题视频笔记</h3>
   <div class="book-sub">单个技术视频的拆解</div>
@@ -103,7 +114,7 @@ description: 整门课程的视频笔记，按讲次整理核心结论、板书�
 
 </div>
 
-全部笔记合计 **101 篇、约 109 小时视频课程、1901 张插图**。其中 CS231A 没有录像，那 14 篇是官方 Course Notes 的逐节全译与课件笔记，不计入视频时长。
+全部笔记合计 **107 篇、约 114 小时视频课程、2006 张插图**。其中 CS231A 没有录像，那 14 篇是官方 Course Notes 的逐节全译与课件笔记，不计入视频时长。
 
 ## 一页笔记长什么样
 

@@ -151,6 +151,19 @@ export const courseNotesSidebar = [
     ],
   },
   {
+    text: "MIT 6.S183 扩散模型实践导论（IAP 2026）",
+    collapsed: true,
+    items: [
+      { text: '课程首页', link: '/coursenotes/mit-6s183-diffusion-iap-2026/' },
+      { text: "L01 · 扩散模型导论：为什么固定去噪映射胜出", link: '/coursenotes/mit-6s183-diffusion-iap-2026/l01-introduction-to-diffusion' },
+      { text: "L02 · 扩散的多种视角：ODE、SDE 与等价参数化", link: '/coursenotes/mit-6s183-diffusion-iap-2026/l02-perspectives-on-diffusion' },
+      { text: "L03 · 条件生成与引导：Classifier Guidance 与 CFG", link: '/coursenotes/mit-6s183-diffusion-iap-2026/l03-conditioning-and-guidance' },
+      { text: "L04 · 蒸馏：少步采样与 2D 先验迁移到 3D", link: '/coursenotes/mit-6s183-diffusion-iap-2026/l04-distillation' },
+      { text: "L05 · 应用：潜空间图像生成与机器人策略", link: '/coursenotes/mit-6s183-diffusion-iap-2026/l05-applications-of-diffusion' },
+      { text: "L06 · 泛化：记忆、归纳偏置与全课总结", link: '/coursenotes/mit-6s183-diffusion-iap-2026/l06-generalization-in-diffusion' },
+    ],
+  },
+  {
     text: "专题视频笔记",
     collapsed: true,
     items: [

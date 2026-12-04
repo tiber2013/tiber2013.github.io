@@ -13,3 +13,7 @@ readingnotes/**/_source/
 
 # 私密版（含全文译文，仅 Tailscale 内网部署，不公开）
 private/
+
+# 临时调试产物
+.tmp/
+.tmp_*

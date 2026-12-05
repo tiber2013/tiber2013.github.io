@@ -1,5 +1,9 @@
 import { defineConfig } from 'vitepress'
-import { readingNotesSidebar } from './readingnotes.mts'
+import {
+  readingNotesSidebar,
+  foundationsCVSidebar,
+  polygonMeshProcessingSidebar,
+} from './readingnotes.mts'
 import { courseNotesSidebar } from './coursenotes.mts'
 
 export default defineConfig({
@@ -30,6 +34,8 @@ export default defineConfig({
       { text: 'Resume', link: '/resume/' },
     ],
     sidebar: {
+      '/readingnotes/foundations-of-computer-vision/': foundationsCVSidebar,
+      '/readingnotes/polygon-mesh-processing/': polygonMeshProcessingSidebar,
       '/readingnotes/': readingNotesSidebar,
       '/coursenotes/': courseNotesSidebar,
       '/notes/': [

@@ -1,6 +1,20 @@
-// 由脚本生成：读书笔记侧边栏。新增书籍时在 readingnotes/ 下建目录并追加一项。
+// 由脚本生成：读书笔记侧边栏。书架页与各书页面分别挂载独立侧边栏。
 
 export const readingNotesSidebar = [
+  {
+    text: '书架',
+    items: [{ text: '全部书籍', link: '/readingnotes/' }],
+  },
+  {
+    text: '已收录书籍',
+    items: [
+      { text: 'Foundations of Computer Vision', link: '/readingnotes/foundations-of-computer-vision/' },
+      { text: 'Polygon Mesh Processing', link: '/readingnotes/polygon-mesh-processing/' },
+    ],
+  },
+]
+
+export const foundationsCVSidebar = [
   {
     text: '书架',
     items: [{ text: '全部书籍', link: '/readingnotes/' }],
@@ -165,7 +179,14 @@ export const readingNotesSidebar = [
       { text: '第 55 章 · 简单视觉系统回顾', link: '/readingnotes/foundations-of-computer-vision/ch55-a-simple-vision-system-revisited' },
     ],
   },
-  // BEGIN:polygon-mesh-processing
+]
+
+// BEGIN:polygon-mesh-processing
+export const polygonMeshProcessingSidebar = [
+  {
+    text: '书架',
+    items: [{ text: '全部书籍', link: '/readingnotes/' }],
+  },
   {
     text: 'Polygon Mesh Processing',
     collapsed: false,
@@ -184,5 +205,5 @@ export const readingNotesSidebar = [
       { text: '附录 A · 数值计算与稀疏线性系统求解', link: '/readingnotes/polygon-mesh-processing/appendix-a-numerics' },
     ],
   },
-  // END:polygon-mesh-processing
 ]
+// END:polygon-mesh-processing

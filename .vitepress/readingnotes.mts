@@ -165,4 +165,24 @@ export const readingNotesSidebar = [
       { text: '第 55 章 · 简单视觉系统回顾', link: '/readingnotes/foundations-of-computer-vision/ch55-a-simple-vision-system-revisited' },
     ],
   },
+  // BEGIN:polygon-mesh-processing
+  {
+    text: 'Polygon Mesh Processing',
+    collapsed: false,
+    items: [
+      { text: '书籍首页', link: '/readingnotes/polygon-mesh-processing/' },
+      { text: '前言 · 几何处理管线与全书地图', link: '/readingnotes/polygon-mesh-processing/preface' },
+      { text: '第 1 章 · 曲面表示', link: '/readingnotes/polygon-mesh-processing/ch01-surface-representations' },
+      { text: '第 2 章 · 网格数据结构', link: '/readingnotes/polygon-mesh-processing/ch02-mesh-data-structures' },
+      { text: '第 3 章 · 微分几何与离散算子', link: '/readingnotes/polygon-mesh-processing/ch03-differential-geometry' },
+      { text: '第 4 章 · 网格光顺与去噪', link: '/readingnotes/polygon-mesh-processing/ch04-smoothing' },
+      { text: '第 5 章 · 网格参数化', link: '/readingnotes/polygon-mesh-processing/ch05-parameterization' },
+      { text: '第 6 章 · 重网格化', link: '/readingnotes/polygon-mesh-processing/ch06-remeshing' },
+      { text: '第 7 章 · 网格简化与形状逼近', link: '/readingnotes/polygon-mesh-processing/ch07-simplification-and-approximation' },
+      { text: '第 8 章 · 模型修复', link: '/readingnotes/polygon-mesh-processing/ch08-model-repair' },
+      { text: '第 9 章 · 网格变形', link: '/readingnotes/polygon-mesh-processing/ch09-deformation' },
+      { text: '附录 A · 数值计算与稀疏线性系统求解', link: '/readingnotes/polygon-mesh-processing/appendix-a-numerics' },
+    ],
+  },
+  // END:polygon-mesh-processing
 ]

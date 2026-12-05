@@ -23,6 +23,17 @@ description: 整本书的系统性读书笔记，按章节整理要点、核心�
   </div>
 </a>
 
+<a class="book-card" href="./polygon-mesh-processing/">
+  <h3>Polygon Mesh Processing</h3>
+  <div class="book-sub">Botsch · Kobbelt · Pauly · Alliez · Lévy — A K Peters, 2010</div>
+  <p>数字几何处理领域经典专著。从曲面表示与半边结构讲起，系统覆盖离散微分几何、光顺、参数化、重网格化、简化、模型修复、变形与稀疏线性求解器。</p>
+  <div class="book-tags">
+    <span>11 篇精读</span>
+    <span>143 幅全量插图</span>
+    <span>几何处理管线</span>
+  </div>
+</a>
+
 </div>
 
 ## 为什么单独开一个模块

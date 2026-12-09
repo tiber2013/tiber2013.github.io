@@ -825,7 +825,7 @@ Route 2 是 `encourage reporting norms (e.g., people report confidence intervals
 
 73:09 讲师提出另一个 concern：dataset quality（数据集质量）。他先回扣前面展示过的 SWE-bench / SWE-bench Verified 榜单：之所以有 Verified 版，是因为原版里有一批任务「单元测试不够严谨」（the unit tests that weren't quite rigorous enough）等问题被修掉了。他接着说很多其他基准也经历过同样的审计过程，点名 GSM8K、MMLU：人们做了更仔细的审计后发现「等等，这道题有点问题」（something's broken around this question）。这里的重点是：基准不是一次发布就永久可信的静态对象，而是会被持续修订的版本化产物，因此看榜单分数时连「哪个版本」都必须核对。
 
-画面给了两个具体坏样本，都是转写里念到但没写全的。左边是一张婴儿照片，题面 `Question: Does the baby have socks on?²`，下面红字判语 `There is no way to tell.`（无从判断）——画面被遮住的部分根本看不到脚，讲师也说 there's no way to tell。右边是一道数学题：`A curve is given parametrically by the equations`，选项 `$A)\ \pi/2\quad B)\ \pi\quad C)\ 2+\pi\quad D)\ 2\pi$`，红字判语 `The equations for the curve are missing.`（曲线方程缺失），对应转写里 there's no curve given in this text, so you can't answer this question。两例说明数据集质量问题不只是「答案标错」，而是题面信息不完整，导致任何模型、任何人都无法作答；这类样本会让分数被一个与能力无关的下界压住。
+画面给了两个具体坏样本，都是转写里念到但没写全的。左边是一张婴儿照片，题面 `Question: Does the baby have socks on?²`，下面红字判语 `There is no way to tell.`（无从判断）——画面被遮住的部分根本看不到脚，讲师也说 there's no way to tell。右边是一道数学题：`A curve is given parametrically by the equations`，选项 $A)\ \pi/2\quad B)\ \pi\quad C)\ 2+\pi\quad D)\ 2\pi$，红字判语 `The equations for the curve are missing.`（曲线方程缺失），对应转写里 there's no curve given in this text, so you can't answer this question。两例说明数据集质量问题不只是「答案标错」，而是题面信息不完整，导致任何模型、任何人都无法作答；这类样本会让分数被一个与能力无关的下界压住。
 
 ![「婴儿穿没穿袜子」与「曲线方程缺失」两个坏样本，以及 14 个基准的审计数据表](/coursenotes/cs336-language-modeling-sp26/l12-evaluation/kf_0058_01-14-28.jpg)
 

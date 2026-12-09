@@ -88,7 +88,7 @@ CRS 的常见变体：对称矩阵只存下三角；对角元单独存一个数�
 
 迭代法生成逼近序列 $\mathbf{x}^{(0)}, \mathbf{x}^{(1)}, \dots \to \mathbf{x}^*$。误差 $\mathbf{e}^{(k)} = \mathbf{x}^* - \mathbf{x}^{(k)}$ 不可知，用残差 $\mathbf{r}^{(k)} = \mathbf{b} - \mathbf{Ax}^{(k)}$ 估计，二者满足 $\mathbf{Ae}^{(k)} = \mathbf{r}^{(k)}$，故 $\|\mathbf{e}^{(k)}\| \le \|\mathbf{A}^{-1}\|\,\|\mathbf{r}^{(k)}\|$。实践中以 $\|\mathbf{Ax}^{(k)} - \mathbf{b}\| < \epsilon$ 为停机准则，并设最大迭代数 $k_{\max}$ 防止数值不收敛时死循环。
 
-**Jacobi 与 Gauss-Seidel**：把 $\mathbf{Ax}=\mathbf{b}$ 逐行解出 $x_i$。Jacobi 用旧值更新：$x_i^{(k+1)} = \frac{1}{a_{i,i}}(b_i - \sum_{j\ne i} a_{i,j} x_j^{(k)})$；Gauss-Seidel 立即使用本轮新值：求和拆成 $j&lt;i$ 用 $x_j^{(k+1)}$、$j&gt;i$ 用 $x_j^{(k)}$。Gauss-Seidel 只需一份解向量（原地覆盖），但依赖变量顺序、本质串行；Jacobi 与顺序无关、易并行。两者都要求对角元非零，且**对角占优** $\left|a_{i,i}\right| > \sum_{j\ne i}|a_{i,j}|$ 是收敛的充分条件。它们实现极简（甚至不需要稀疏矩阵结构），但只快速消除误差高频分量，误差一旦变光滑迭代就停滞——**超过几千顶点的网格就不该用了**。
+**Jacobi 与 Gauss-Seidel**：把 $\mathbf{Ax}=\mathbf{b}$ 逐行解出 $x_i$。Jacobi 用旧值更新：$x_i^{(k+1)} = \frac{1}{a_{i,i}}(b_i - \sum_{j\ne i} a_{i,j} x_j^{(k)})$；Gauss-Seidel 立即使用本轮新值：求和拆成 $j<i$ 用 $x_j^{(k+1)}$、$j>i$ 用 $x_j^{(k)}$。Gauss-Seidel 只需一份解向量（原地覆盖），但依赖变量顺序、本质串行；Jacobi 与顺序无关、易并行。两者都要求对角元非零，且**对角占优** $\left|a_{i,i}\right| > \sum_{j\ne i}|a_{i,j}|$ 是收敛的充分条件。它们实现极简（甚至不需要稀疏矩阵结构），但只快速消除误差高频分量，误差一旦变光滑迭代就停滞——**超过几千顶点的网格就不该用了**。
 
 **共轭梯度（CG）**：解 $\mathbf{Ax}=\mathbf{b}$ 等价于最小化二次型
 

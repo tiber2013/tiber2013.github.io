@@ -1,6 +1,6 @@
 ---
 title: "第 5 讲 · 生成对抗网络（GANs）"
-description: "本讲把 GAN 归入隐式生成模型：只学习从噪声到样本的采样器 ，不显式建模或评估 。训练是生成器与判别器的极小极大博弈；在最优判别器下，目标与 JSD 相关，使 GAN 介于 mode covering 与 mode s…"
+description: "本讲把 GAN 归入隐式生成模型：只学习从噪声到样本的采样器，不显式建模或评估密度。训练是生成器与判别器的极小极大博弈；在最优判别器下，目标与 JSD 相关，使 GAN 介于 mode covering 与 mode seeking 之间。"
 ---
 
 # 第 5 讲 · 生成对抗网络（GANs）

@@ -39,13 +39,13 @@ HBM bandwidth                      | 2 TB/s    | 3.35 TB/s | 8 TB/s
 (B200s also have tensor memory (TMEM) for tensor cores (between registers and shared memory), invisible to programmer.)
 ```
 
-把带宽关系写成不等式就是 $$\text{BW}_{\text{register}} \;>\; \text{BW}_{L1/\text{shared}} \;>\; \text{BW}_{L2} \;>\; \text{BW}_{HBM}, \qquad \text{而容量大小恰好反过来}$$。这一"远慢近快、近快却小"的直觉是后面所有优化的根基：等到讲 kernel 时反复出现的"从 HBM 读入片上、算完写回"，正是为了绕开 HBM 的相对昂贵；可以说本段后面每一个硬件细节，都是在解释为什么不能让数据频繁往返 HBM。
+把带宽关系写成不等式就是 $\text{BW}_{\text{register}} \;>\; \text{BW}_{L1/\text{shared}} \;>\; \text{BW}_{L2} \;>\; \text{BW}_{HBM}$，而容量大小恰好反过来。这一"远慢近快、近快却小"的直觉是后面所有优化的根基：等到讲 kernel 时反复出现的"从 HBM 读入片上、算完写回"，正是为了绕开 HBM 的相对昂贵；可以说本段后面每一个硬件细节，都是在解释为什么不能让数据频繁往返 HBM。
 
 这里有几个易错点。第一，不要把 L1 与 shared memory 当成两块独立的存储，幻灯片把它们写在同一行 `L1 cache + shared memory (per SM)`，就是在强调物理上是一块、只是控制权不同。第二，别被 8 TB/s 这个"大数字"迷惑：与寄存器带宽 ~447 TB/s 相比，HBM 仍慢了约两个数量级，所以"慢"始终是相对片上存储而言。第三，讲者说"没怎么变"的是 SM 数量与寄存器文件（256 KB 三代数保持一致），而 HBM 容量从 80 GB 涨到 192 GB、带宽从 2 TB/s 涨到 8 TB/s 才是逐代大涨的列；表格里 B200 的 L2 写成 96–126 MB 是一个区间而非定值。第四，幻灯片底部专门注明 B200 还新增了 tensor memory（TMEM，张量内存），位于寄存器与 shared memory 之间、服务于 tensor cores，且"对程序员不可见"——这类"硬件里有、模型里没有"的机制，正好预告了本段后半部分"编程模型与硬件并不一一对应"的主题。
 
 ## 编程模型：线程、线程块与 Grid [03:18 - 05:05]
 
-讲者接着问"如何给 GPU 编程"，给出 programming model（编程模型）的三层概念。thread（线程）在数据的一小部分上执行一段代码，图中每一根箭头都可以看作一个线程；这些线程被组织成 thread block（线程块），也叫 concurrent thread array（CTA，并发线程数组），即一组线程；thread block 的集合再构成 grid（网格）。启动一个 kernel，本质上就是启动一个由线程块和线程组成的 grid，让它们全部并行地同时做计算。幻灯片 `Programming model` 用一块绿色大方框标成 `Grid`，里面排成 2 行 4 列共 8 个白色 CTA 小方框，每个 CTA 里画了约 9 条绿色向下箭头代表线程——这就是"grid 装 CTA、CTA 装 thread"的三层包含关系，用集合可写作 $$\text{Grid} = \{\text{CTA}_1, \text{CTA}_2, \ldots, \text{CTA}_8\}, \qquad \text{CTA} = \{t_1, t_2, \ldots, t_n\}$$。
+讲者接着问"如何给 GPU 编程"，给出 programming model（编程模型）的三层概念。thread（线程）在数据的一小部分上执行一段代码，图中每一根箭头都可以看作一个线程；这些线程被组织成 thread block（线程块），也叫 concurrent thread array（CTA，并发线程数组），即一组线程；thread block 的集合再构成 grid（网格）。启动一个 kernel，本质上就是启动一个由线程块和线程组成的 grid，让它们全部并行地同时做计算。幻灯片 `Programming model` 用一块绿色大方框标成 `Grid`，里面排成 2 行 4 列共 8 个白色 CTA 小方框，每个 CTA 里画了约 9 条绿色向下箭头代表线程——这就是"grid 装 CTA、CTA 装 thread"的三层包含关系，用集合可写作 $\text{Grid} = \{\text{CTA}_1, \text{CTA}_2, \ldots, \text{CTA}_8\}, \qquad \text{CTA} = \{t_1, t_2, \ldots, t_n\}$。
 
 ![GPU 编程模型示意图：绿色 Grid 大方框内排布 2 行 4 列共 8 个 CTA，每个 CTA 内含若干线程箭头](/coursenotes/cs336-language-modeling-sp26/l06-kernels-triton-xla/kf_0003_00-03-23.jpg)
 

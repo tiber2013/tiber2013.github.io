@@ -101,20 +101,108 @@ description: 整门课程的视频笔记，按讲次整理核心结论、板书�
   </div>
 </a>
 
+<a class="book-card" href="./princeton-robotics-2026/">
+  <h3>Princeton 机器人学导论</h3>
+  <div class="book-sub">Introduction to Robotics · Fall 2026 · IROM Lab</div>
+  <p>从离散运动规划、RRT 与四旋翼微分平坦，到 PD/LQR 控制、光流、贝叶斯/卡尔曼/粒子滤波与 Visual/VGGT SLAM，再到模仿学习、Flow Matching、VLA、DAgger、强化学习与世界模型；结合官方 Dropbox 课件与讲义整理。</p>
+  <div class="book-tags">
+    <span>21 讲</span>
+    <span>约 24 小时</span>
+    <span>344 张关键帧</span>
+  </div>
+</a>
+
+<a class="book-card" href="./flow-matching-and-diffusion-models/">
+  <h3>Flow Matching 与扩散模型专题合集</h3>
+  <div class="book-sub">YouTube 专题合集 · MeanFlow / dLLM / Flow Matching / Sora</div>
+  <p>5 篇精炼专题串讲：从归一化流与流匹配直觉、扩散模型训练与加速，到单步生成模型 MeanFlow、扩散语言模型（dLLM）与 OpenAI Sora 架构解析。</p>
+  <div class="book-tags">
+    <span>5 讲</span>
+    <span>约 1 小时</span>
+    <span>79 张关键帧</span>
+  </div>
+</a>
+
+<a class="book-card" href="./rethinkfun-generative-models/">
+  <h3>RethinkFun 生成算法系列</h3>
+  <div class="book-sub">生成模型中文原理与代码精讲（已收录公开 5 讲）</div>
+  <p>从凸函数、Jensen 不等式与 KL 散度出发，深入讲解 VAE 变分自编码器（含 ELBO 推导与 ConvVAE PyTorch 实现）、DDPM、Flow Matching 与 Score-Based Model 的核心直觉。</p>
+  <div class="book-tags">
+    <span>5 讲</span>
+    <span>约 1.5 小时</span>
+    <span>66 张关键帧</span>
+  </div>
+</a>
+
+<a class="book-card" href="./rethinkfun-multimodal-llms/">
+  <h3>RethinkFun 多模态大模型系列</h3>
+  <div class="book-sub">视觉骨干与多模态对齐演进（已收录公开 4 讲）</div>
+  <p>按技术脉络拆解 ViT（Vision Transformer）、CLIP 图文对比学习、MoCo 动量队列与 ALBEF 多模态融合框架。</p>
+  <div class="book-tags">
+    <span>4 讲</span>
+    <span>约 1.1 小时</span>
+    <span>52 张关键帧</span>
+  </div>
+</a>
+
+<a class="book-card" href="./rethinkfun-llm-training/">
+  <h3>RethinkFun 大模型训练系列</h3>
+  <div class="book-sub">预训练、指令微调与强化学习（已收录公开 3 讲）</div>
+  <p>串联大语言模型完整训练栈：自回归预训练与分布式训练基础、SFT 指令微调与 NEFTune 噪声增强、以及零基础推导 PPO 强化学习。</p>
+  <div class="book-tags">
+    <span>3 讲</span>
+    <span>约 1 小时</span>
+    <span>44 张关键帧</span>
+  </div>
+</a>
+
+<a class="book-card" href="./lee-diffusion-model/">
+  <h3>李宏毅《生成式 AI：Diffusion Model》</h3>
+  <div class="book-sub">NTU · 台大李宏毅 · 6 讲</div>
+  <p>先用直觉剖析扩散模型「从噪声中凿出图像」以及 Stable Diffusion / DALL-E / Imagen 的共同套路，再用 4 讲逐行推完 VAE 类比、DDPM 数学目标与条件采样。</p>
+  <div class="book-tags">
+    <span>6 讲</span>
+    <span>约 2 小时</span>
+    <span>96 张关键帧</span>
+  </div>
+</a>
+
+<a class="book-card" href="./3dgs-tutorial-3dv-2024/">
+  <h3>3DV 2024：3D Gaussian Splatting 教程</h3>
+  <div class="book-sub">3DV 2024 Tutorial · Bernhard Kerbl / Jonathon Luiten 等</div>
+  <p>涵盖 3DGS 工程实践与光栅化细节（Part 2）、动态 3D 高斯（Part 3）以及基于 SuGaR 与 Gaussian Frosting 的表面重建方法（Part 4）。</p>
+  <div class="book-tags">
+    <span>3 讲</span>
+    <span>约 2.2 小时</span>
+    <span>80 张关键帧</span>
+  </div>
+</a>
+
+<a class="book-card" href="./nerf-hands-on/">
+  <h3>NeRF 手把手代码级精讲（AI葵）</h3>
+  <div class="book-sub">kwea123 · nerf_pl + Colab 实战</div>
+  <p>两讲打通 NeRF 代码级闭环：光线坐标系推导、nerf_pl 训练自有数据，以及体渲染、提取 3D Mesh、去噪与顶点上色全流程。</p>
+  <div class="book-tags">
+    <span>2 讲</span>
+    <span>约 1 小时</span>
+    <span>35 张关键帧</span>
+  </div>
+</a>
+
 <a class="book-card" href="./topics/">
   <h3>专题视频笔记</h3>
-  <div class="book-sub">单个技术视频的拆解</div>
-  <p>不属于任何一门课、但值得单独存档的视频：DINOv3、NLP 简史、从 LLM 到 Agent Skill 的概念链路、RLHF。</p>
+  <div class="book-sub">单个技术视频与论文串讲拆解</div>
+  <p>不属于任何一门课、但值得单独存档的视频：DINOv3、DINO v1、Flow Matching 物理直觉、NLP 简史、LLM 到 Agent Skill、RLHF 与多模态论文串讲。</p>
   <div class="book-tags">
-    <span>4 篇</span>
-    <span>约 1 小时</span>
-    <span>71 张关键帧</span>
+    <span>9 篇</span>
+    <span>约 4 小时</span>
+    <span>134 张关键帧</span>
   </div>
 </a>
 
 </div>
 
-全部笔记合计 **107 篇、约 114 小时视频课程、2006 张插图**。其中 CS231A 没有录像，那 14 篇是官方 Course Notes 的逐节全译与课件笔记，不计入视频时长。
+全部笔记合计 **160 篇、约 151 小时视频课程、2865 张插图**。其中 CS231A 没有录像，那 14 篇是官方 Course Notes 的逐节全译与课件笔记，不计入视频时长。
 
 ## 一页笔记长什么样
 
